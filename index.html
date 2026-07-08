@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Poppins,sans-serif;background:linear-gradient(135deg,#ffd1e8,#f7d7ff);overflow-x:hidden;color:#333}
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+h1{font-family:'Great Vibes',cursive;font-size:72px;color:#ff2d75;margin:0}
+.btn{padding:14px 28px;background:#ff2d75;color:#fff;border-radius:30px;text-decoration:none}
+.sec{max-width:900px;margin:40px auto;padding:25px;background:rgba(255,255,255,.7);backdrop-filter:blur(10px);border-radius:18px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.ph{height:160px;background:#fff;border:2px dashed #ff78aa;border-radius:12px;display:flex;align-items:center;justify-content:center}
+.heart{position:fixed;bottom:-20px;animation:f 8s linear infinite}
+@keyframes f{to{transform:translateY(-110vh) rotate(360deg)}}
+#msg{display:none;font-size:2em;color:#ff2d75}
+</style></head>
+<body>
+<div class="hero">
+<h1>Happy Birthday, Pihu ❤️</h1>
+<p>To the most beautiful person in my life.</p>
+<a class="btn" href="#letter">Open My Surprise</a>
+</div>
+<div class="sec" id="letter">
+<h2>💌 A Letter For You</h2>
+<p>Happy Birthday, my love! Every moment with you is a beautiful memory. Thank you for filling my life with happiness, laughter, and love. I hope this year brings you endless smiles and dreams come true. I love you today, tomorrow, and forever. ❤️</p>
+</div>
+<div class="sec">
+<h2>📸 Our Memories</h2>
+<div class="gallery">
+<div class="ph">Add Photo 1</div><div class="ph">Add Photo 2</div><div class="ph">Add Photo 3</div>
+<div class="ph">Add Photo 4</div><div class="ph">Add Photo 5</div><div class="ph">Add Photo 6</div>
+</div></div>
+<div class="sec" style="text-align:center">
+<button class="btn" onclick="surprise()">🎁 Click for Surprise</button>
+<div id="msg">I Love You Forever ❤️🎉</div>
+</div>
+<script>
+setInterval(()=>{let h=document.createElement('div');h.className='heart';h.innerHTML=['❤️','💖','💕'][Math.floor(Math.random()*3)];
+h.style.left=Math.random()*100+'vw';h.style.fontSize=(20+Math.random()*20)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),8000)},300);
+function surprise(){document.getElementById('msg').style.display='block';alert('Happy Birthday ❤️');}
+</script>
+</body></html>
